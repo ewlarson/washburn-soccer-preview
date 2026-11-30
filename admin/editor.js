@@ -10,7 +10,7 @@ async function startPracticeEditor() {
     name: "postSave",
     handler: ({ entry }) => {
       localStorage.setItem(key, JSON.stringify(entry.get("data").toJS()));
-    }
+    },
   });
   CMS.init();
 }

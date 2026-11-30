@@ -10,9 +10,9 @@ collections:
         file: content/home.json
         format: json
         fields:
-          - {name: title, label: Event title, widget: string}
-          - {name: opponent, label: Matchup, widget: string}
-          - {name: summary, label: Event description, widget: text}
-          - {name: girlsTime, label: Girls’ varsity kickoff, widget: string}
-          - {name: boysTime, label: Boys’ varsity kickoff, widget: string}
-          - {name: venue, label: Venue, widget: string}
+          - { name: title, label: Event title, widget: string }
+          - { name: opponent, label: Matchup, widget: string }
+          - { name: summary, label: Event description, widget: text }
+          - { name: girlsTime, label: Girls’ varsity kickoff, widget: string }
+          - { name: boysTime, label: Boys’ varsity kickoff, widget: string }
+          - { name: venue, label: Venue, widget: string }
